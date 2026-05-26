@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;700;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Secular+One&family=JetBrains+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -22,15 +22,17 @@
 html, body {
   background: var(--bg);
   color: var(--text);
-  font-family: 'Inter', sans-serif;
+  font-family: 'Heebo', sans-serif;
   overflow: hidden;
   height: 100%;
   width: 100%;
+  direction: rtl;
+  text-align: right;
 }
 
-h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; }
+h1, h2, h3, h4 { font-family: 'Heebo', sans-serif; text-align: right; }
 code, pre { font-family: 'JetBrains Mono', monospace; }
-.display { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.02em; }
+.display { font-family: 'Secular One', 'Heebo', sans-serif; letter-spacing: 0.02em; }
 
 .slide {
   width: 100vw;
@@ -41,6 +43,8 @@ code, pre { font-family: 'JetBrains Mono', monospace; }
   background: var(--bg);
   position: relative;
   overflow: hidden;
+  direction: rtl;
+  text-align: right;
 }
 
 .slide::before {
@@ -86,7 +90,7 @@ code, pre { font-family: 'JetBrains Mono', monospace; }
 }
 
 .slide-label {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Heebo', sans-serif;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -104,11 +108,11 @@ code, pre { font-family: 'JetBrains Mono', monospace; }
 }
 
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 24px; }
-.card-raw { border-left: 2px solid var(--border); padding: 16px 0 16px 24px; }
-.card-accent  { border-left: 3px solid var(--primary); }
-.card-blue    { border-left: 3px solid var(--blue); }
-.card-green   { border-left: 3px solid var(--success); }
-.card-red     { border-left: 3px solid var(--danger); }
+.card-raw { border-right: 2px solid var(--border); padding: 16px 24px 16px 0; }
+.card-accent  { border-right: 3px solid var(--primary); }
+.card-blue    { border-right: 3px solid var(--blue); }
+.card-green   { border-right: 3px solid var(--success); }
+.card-red     { border-right: 3px solid var(--danger); }
 
 .badge {
   display: inline-flex;
@@ -117,13 +121,13 @@ code, pre { font-family: 'JetBrains Mono', monospace; }
   border-radius: 2px;
   font-size: 11px;
   font-weight: 700;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Heebo', sans-serif;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
 .section-label {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Heebo', sans-serif;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.22em;
@@ -134,11 +138,12 @@ code, pre { font-family: 'JetBrains Mono', monospace; }
   display: inline-block;
   margin-bottom: 22px;
   width: 100%;
+  text-align: right;
 }
 
 .pres-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; overflow: hidden; }
-.pres-table th { background: var(--surface-2); padding: 10px 20px; text-align: left; font-family: 'Space Grotesk', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.14em; color: var(--text-muted); text-transform: uppercase; border-bottom: 1px solid var(--border); }
-.pres-table td { padding: 12px 20px; font-size: 16px; color: var(--text); border-bottom: 1px solid var(--border); vertical-align: top; }
+.pres-table th { background: var(--surface-2); padding: 10px 20px; text-align: right; font-family: 'Heebo', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.14em; color: var(--text-muted); text-transform: uppercase; border-bottom: 1px solid var(--border); }
+.pres-table td { padding: 12px 20px; font-size: 16px; color: var(--text); border-bottom: 1px solid var(--border); vertical-align: top; text-align: right; }
 .pres-table tr:last-child td { border-bottom: none; }
 
 @media print {
